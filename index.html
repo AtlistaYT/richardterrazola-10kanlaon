@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+header, footer{
+background: black;
+color: White;
+text-align: center;
+paddig:20px;
+}
+
+.container {
+    flex: 1;
+    display: flex;
+    height: 75%;
+}
+nav.sidebar {
+    width: 150px;
+    background: #e6e6e6;
+    padding: 20px;
+    box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+}
+nav.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+nav.sidebar li {
+    margin-bottom: 12px;
+}
+nav.sidebar a {
+    text-decoration: none;
+    color: #003366;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+ul {
+list-style-type: none;
+margin: 0;
+padding: 0;
+overflow: hidden;
+background-color: yellow;
+}
+
+li {
+float: left;
+}
+
+li a, .dropbtn {
+display: inline-block;
+color: red;
+text-align: center;
+padding: 14px 16px;
+text-decoration: none;
+}
+li a:hover, .dropdown:hover .dropbtn {
+background-color: lightgreen;
+}
+.dropdown-content {
+display: none;
+position: absolute;
+background-color: yellow;
+min-width: 120px;
+}
+.dropdown-content a {
+color: red;
+padding: 12px 16px;
+text-decoration: none;
+display: block;
+text-align: left;
+}
+.dropdown-content a:hover {background-color: lightgreen;}
+.dropdown:hover .dropdown-content {
+display: block;
+}
+</style>
+</head>
+
+<body>
+<header>
+<h1>Richard Porfolio</h1>
+<h3>Santo Domingo Integrated High School</h3>
+</header>
+
+
+
+
+
+
+<ul>
+<li><a href="index.html">Home</a></li>
+<li class="dropdown">
+<a href="javascript:void(0)" class="dropbtn">Term 1</a>
+<div class="dropdown-content">
+<a href="index.html">Visual Arts</a>
+</div>
+</li>
+<li class="dropdown">
+<a href="javascript:void(0)" class="dropbtn">Term 2</a>
+<div class="dropdown-content">
+<a href="Activity1.html">Activity 1</a>
+<a href="Activity2.html">Activity 2</a>
+<a href="Activity3.html">Activity 3</a>
+<a href="Activity4.html">Activity 4</a>
+<a href="Activity5-6.html">Activity 5</a>
+<a href="Activity5-6.html">Activity 6</a>
+<a href="Activity7.html">Activity 7</a>
+<a href="Activity8.html">Activity 8</a>
+<a href="Alignment.html">Activity 9</a>
+<a href="Animation1.html">Activity 10</a>
+<a href="Transition.html">Activity 11</a>
+</div>
+</li>
+<li class="dropdown">
+<a href="javascript:void(0)" class="dropbtn">Term 3</a>
+<div class="dropdown-content">
+<a onclick="loadContent('goodbye')">Goodbye</a>
+
+</div>
+</li>
+
+<li><a href="https://www.facebook.com/share/1GgprvjkNb/">About</a></li>
+</ul>
+
+<div class="container">
+<nav class="sidebar">
+<ul>
+<li><a onclick="loadContent('mission')">Mission</a></li>
+<li><a onclick="loadContent('vision')">Vision</a></li>
+<li><a onclick="loadContent('core')">Core values</a></li>
+<li><a onclick="loadContent('philo')">Philosophy</a></li>
+</ul>
+</nav>
+<main id="content">
+    <h2>Welcome SDIHS!</h2>
+    <p>Batang Santo likas na mabait, matalino, at aktibo!<br><br>School for talented students.<br><br>10 - Kanlaon</p>
+</main>
+</div>
+
+
+
+
+
+<footer>
+<p>&copy;Richard Terrazola - 10 - Kanlaon</p>
+</footer>
+
+
+<script>
+    function loadContent(section) {
+        const content = document.getElementById('content');
+        if (section === 'mission') {
+            content.innerHTML =
+`<h2>Mission</h2>
+<p>To protect and promote the right of every Filipino to quality, equitable, culture-based, and complete basic education where <br>
+Students learn in a child-friendly, gender-sensitive, safe, and motivating environment.</p>`;
+        }
+
+        else if (section === 'vision') {
+            content.innerHTML =
+`<h2>Vision</h2>
+<p>We dream of Filipinos who passionately love their country and whose values and competencies enable them to realize their full potential and contribute meaningfully to building the nation.</p>`;
+        }
+
+        else if (section === 'core') {
+            content.innerHTML =
+`<h2>Core Values</h2>
+<p>MAKA - Diyos<br>MAKA - Kalikasan<br>MAKA - Bansa<br>MAKA - Tao</p>`;
+        }
+        else if (section === 'philo') {
+            content.innerHTML =
+`<h2>Philosophy</h2>
+<p>Philosophy
+The philosophies shape the principles that guide teaching and learning in the Philippines' education system. </h3></p>
+<br><h4>Perennialism</h4>
+<br><h4>Progressivism</h4>
+<br><h4>Reconstructionism</h4>
+<br><h4>Existentialism</h4>
+<br><h4>Pragmatism</h4>
+<br><h4>Rationalism</h4>
+<br><h4>Utilitarianism</h4>
+<br><h4>Empiricism </h4></p>`;
+        } 
+   else if (section === 'goodbye') {
+     content.innerHTML = `
+      <mark><h1 color:red>GOOD BYE</h1></mark>`;
+  }
+}
+
+</script>
+
+</body>
+</html>
